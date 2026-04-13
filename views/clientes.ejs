@@ -1,0 +1,40 @@
+<%- include ('partials/header.ejs') %>
+    <%- include ('partials/navbar.ejs') %>
+
+        <div class="container idolos-page">
+            <div class="card">
+                <div class="card-header">
+                    <h1>IDOLOS</h1>
+                </div>
+                <div class="card-body">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Nome:</th>
+                                <th>Passagem:</th>
+                                <th>Títulos:</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <% clientes.forEach(cliente=> { %>
+                                <tr>
+                                    <td><img src="/imgs/<%= cliente.imagem %>" class="cliente-photo" alt="Foto de <%= cliente.nome %>"></td>
+                                    <td>
+                                        <%= cliente.nome %>
+                                    </td>
+                                    <td>
+                                        <%= cliente.passagem %>
+                                    </td>
+                                    <td>
+                                        <%= cliente.titulos %>
+                                    </td>
+                                </tr>
+                                <% }) %>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <%- include ('partials/footer.ejs') %>
