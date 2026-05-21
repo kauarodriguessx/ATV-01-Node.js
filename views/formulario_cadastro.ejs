@@ -1,0 +1,34 @@
+<%- include ('partials/header.ejs') %>
+<%- include ('partials/navbar.ejs') %>
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header">
+            <h1>Cadastrar Ídolo</h1>
+        </div>
+        <div class="card-body">
+            <form method="POST" action="/clientes/formulario_cadastro">
+                <div class="form-group mb-3">
+                    <label>Nome do Ídolo:</label>
+                    <input type="text" name="nome" id="nome" placeholder="Insira o nome do Ídolo" class="form-control" required>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Passagem:</label>
+                    <input type="text" name="passagem" id="passagem" placeholder="Insira a passagem (Ex: 1993-1998)" class="form-control" required>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label>Títulos:</label>
+                    <input type="text" name="titulos" id="titulos" placeholder="Insira os títulos conquistados" class="form-control" required>
+                </div>
+                
+                <br>
+                <button class="btn btn-success">Salvar Campeão</button>
+                <a href="/clientes" class="btn btn-secondary">Voltar</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+<%- include ('partials/footer.ejs') %>
